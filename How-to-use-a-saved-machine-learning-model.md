@@ -1,4 +1,4 @@
-To use this software you will have to install Docker and use the directory structure provided in this repository.
+To follow this tutorial you will have to install Docker and use the directory structure provided in this repository.
 
 A model built by mlpipe consists of two files: a vectorizer (vectorizer.pkl) and the saved model itself (model.pkl). loadmodel uses these files to predict the class of new documents. But before predicting the class of new documents, they first must be processed using pdf2nlp.
 

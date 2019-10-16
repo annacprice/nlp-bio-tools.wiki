@@ -5,7 +5,7 @@ The first stage is to create a list of tokens for each pdf using pdf2nlp. Note t
 
 pdf2nlp uses a list of stopwords (pdf2nlp/data/biostopwords.txt) relevant to academic biomedical articles to remove common words which we don't want the model in mlpipe to fit to. By copying the layout of the file, you can create your own list of stopwords (note that this file must also be named biostopwords.txt in order to be used by the program).
 
-A US-UK English dictionary (pdf2nlp/data/ustouk.txt) is also used to convert all the text to UK English. This is to improve the accuracy of the ML model (i.e. without this stage would be counted as two seperate tokens).  
+A US-UK English dictionary (pdf2nlp/data/ustouk.txt) is also used to convert all the text to UK English. This is to improve the accuracy of the ML model (i.e. without this stage equivalent words in UK and US English which have different spellings may counted as two seperate tokens).  
 
 #### Setup: ####
 * All the input pdfs should be placed in pdf2nlp/data/papers

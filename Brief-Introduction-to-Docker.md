@@ -8,7 +8,7 @@ You can find a list of useful Docker commands in the [Docker cheatsheet](https:/
 A Dockerfile is text file which provides instructions to Docker on how to build a Docker image.
 
 ### Images ###
-Images act as a snapshot of a container that Docker can build upon.
+Images act as a snapshot of a container that Docker can build upon. They contain the software and its dependencies.
 
 ### Containers ###
 At runtime images become containers. The software is run in a container.

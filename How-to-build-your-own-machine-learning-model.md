@@ -1,6 +1,14 @@
 To use follow this tutorial you will have to install Docker and use the directory structure provided in this repository.
 
-The machine learning (ML) model built by NLP-Bio-Tools is a binary classification model. To build a model, a large training dataset is required that includes positive (belonging to a group) and negative (not belonging to a group) classes. The training dataset should be reflective of the "real world" data that the saved ML model is likely to encounter. Once the model is built, loadmodel can be used on new documents to predict which class they belong to.
+## Building a training dataset ##
+
+The machine learning (ML) model built by NLP-Bio-Tools is a binary classification model. To build a model, a large training dataset is required that includes positive (belonging to a group) and negative (not belonging to a group) classes. The training dataset should be reflective of the "real world" data that the saved ML model is likely to encounter.
+
+## Machine learning algorithms for text classification ##
+
+## How to evaluate the performance of a ML model ##
+
+## Using the software ##
 
 ### pdf2nlp ###
 The first stage is to create a list of tokens from each pdf using pdf2nlp. pdf2nlp takes an input pdf and parses the text. The parsed text is then processed by a NLP pipeline that returns stemmed tokens, which the machine learning algorithm in mlpipe can fit to. Note that pdf2nlp uses pdfminer which can only extract embedded text and cannot process scanned pdfs.

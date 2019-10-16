@@ -1,4 +1,4 @@
-To use this software you will have to install Docker and use the directory structure provided in this repository.
+To use follow this tutorial you will have to install Docker and use the directory structure provided in this repository.
 
 The machine learning (ML) model built by NLP-Bio-Tools is a binary classification model. To build a model, a large training dataset is required that includes positive (belonging to a group) and negative (not belonging to a group) classes. The training dataset should be reflective of the "real world" data that the saved ML model is likely to encounter. Once the model is built, loadmodel can be used on new documents to predict which class they belong to.
 

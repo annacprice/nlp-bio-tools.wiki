@@ -11,7 +11,7 @@ A Dockerfile is text file which provides instructions to Docker on how to build 
 Images act as a snapshot of a container that Docker can build upon. They contain the software and its dependencies.
 
 ### Containers ###
-At runtime images become containers. The software is run in a container.
+At runtime images become containers. A container can be thought of as a virtual environment in which the software can be run.
 
 ### Volumes ###
 Volumes are used to mount data so it can be accessed by a container. More information on volumes can be found at [Docker Volumes](https://github.com/annacprice/nlp-bio-tools/wiki/Docker-Volumes).

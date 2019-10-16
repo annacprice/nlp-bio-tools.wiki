@@ -1,7 +1,7 @@
 The machine learning (ML) model built by nlp-bio-tools is a binary classification model. To build a model, a large training dataset is required that includes positive (belonging to a group) and negative (not belonging to a group) classes. The training dataset should be reflective of the "real world" data that the saved ML model is likely to encounter. Once the model is built, loadmodel can be used on new documents to predict which class they belong to.
 
 ### pdf2nlp ###
-The first stage is to create a list of tokens for each using pdf2nlp. Note that pdf2nlp uses pdfminer which can only extract embedded text and cannot process scanned pdfs.
+The first stage is to create a list of tokens for each pdf using pdf2nlp. Note that pdf2nlp uses pdfminer which can only extract embedded text and cannot process scanned pdfs.
 
 pdf2nlp uses a list of stopwords (pdf2nlp/data/biostopwords.txt) relevant to academic biomedical articles to remove common words which we don't want the model in mlpipe to fit to. By copying the layout of the file, you can create your own list of stopwords (note that this file must also be named biostopwords.txt in order to be used by the program).
 

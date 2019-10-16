@@ -1,6 +1,10 @@
 To follow this tutorial you will have to install Docker and use the directory structure provided in this repository.
 
+## Background Concepts ##
+
 A model built by mlpipe consists of two files: a vectorizer (vectorizer.pkl) and the saved model itself (model.pkl). loadmodel uses these files to predict the class of new documents. But before predicting the class of new documents, they first must be processed using pdf2nlp.
+
+## Using the software ##
 
 ### pdf2nlp ###
 The first stage is to create a list of tokens from each pdf using pdf2nlp. pdf2nlp takes an input pdf and parses the text. The parsed text is then processed by a NLP pipeline that returns stemmed tokens, which are used by loadmodel to fit the saved ML model to the data. Note that pdf2nlp uses pdfminer which can only extract embedded text and cannot process scanned pdfs.

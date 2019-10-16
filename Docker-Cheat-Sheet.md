@@ -36,7 +36,7 @@ Run an image with an interactive terminal
 ```
 docker run -it user/image
 ```
-Run an image, and delete the container once it's stop running
+Run an image, and delete the container once it's stopped running
 ```
 docker run --rm user/image
 ```

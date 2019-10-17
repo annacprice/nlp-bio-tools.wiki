@@ -1,8 +1,9 @@
 To follow this tutorial you will have to install Docker and use the directory structure provided in this repository.
 
 ## Background Concepts ##
+loadmodel can be used to predict the class of pdf documents using the saved ML model from mlpipe. In the context of machine learning, it has two functions. Either it can be used to evaluate testing datasets, to help refine the performance of your machine learning model. Or once the ML model has been finalised it can be used to evaluate a validation dataset.
 
-A model built by mlpipe consists of two files: a vectorizer (vectorizer.pkl) and the saved model itself (model.pkl). loadmodel uses these files to predict the class of new documents. But before predicting the class of new documents, they first must be processed using pdf2nlp.
+A model built by mlpipe consists of two files: a vectorizer (vectorizer.pkl) and the saved model itself (model.pkl). loadmodel uses these files to predict the class of new pdf documents. But before predicting the class of new documents, they first must be processed using pdf2nlp tp create tokenized txt files.
 
 ## Using the software ##
 

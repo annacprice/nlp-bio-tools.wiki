@@ -1,6 +1,7 @@
 To use follow this tutorial you will have to install Docker and use the directory structure provided in this repository.
 
-## Background Concepts ##
+## Background ##
+To build a machine learning (ML) model requires a large training dataset. You should also use testing and validation datasets to evaluate your saved ML model. For a brief introduction to training, testing and validation datasets see [here](https://github.com/annacprice/nlp-bio-tools/wiki/Crash-Course-in-Machine-Learning).
 
 ## Using the software ##
 

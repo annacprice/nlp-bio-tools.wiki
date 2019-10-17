@@ -2,14 +2,14 @@ To follow this tutorial you will have to install Docker and use the directory st
 
 ## Background ## 
 
-loadmodel can be used to predict the class of the tokenised txt files using the saved ML model from mlpipe. In the context of building a machine learning model, it has two functions. Either it can be used to evaluate testing datasets, to help refine the performance of your machine learning model, or once the ML model has been finalised it can be used to evaluate a validation dataset. In both cases, loadmodel should only be used to evaluate documents which have not been used in the training dataset.
+loadmodel can be used to predict the class of the tokenised txt files using the saved ML model from mlpipe. In the context of building a machine learning model, it has two functions: either it can be used to evaluate testing datasets, to help refine the performance of your machine learning model, or once the ML model has been finalised it can be used to evaluate a validation dataset. In both cases, loadmodel should only be used to evaluate documents which have not been used in the training dataset.
 
-A model built by mlpipe consists of two files: a vectorizer (vectorizer.pkl) and the saved model itself (model.pkl). loadmodel uses these files to predict the class of new pdf documents. But before predicting the class of new documents, they first must be processed using pdf2nlp to create tokenized txt files.
+A model built by mlpipe consists of two files: a vectorizer (vectorizer.pkl) and the saved model itself (model.pkl). loadmodel uses these files to predict the class of new pdf documents. But before predicting the class of new documents, they first must be processed using pdf2nlp to create tokenized txt files. Note that pdf2nlp uses pdfminer which can only extract embedded text and cannot process scanned pdfs.
 
 ## Using the software ##
 
 ### pdf2nlp ###
-The first stage is to create a list of tokens from each pdf using pdf2nlp. pdf2nlp takes an input pdf and parses the text. The parsed text is then processed by a NLP pipeline that returns stemmed tokens, which are used by loadmodel to fit the saved ML model to the data. Note that pdf2nlp uses pdfminer which can only extract embedded text and cannot process scanned pdfs.
+The first stage is to create a list of tokens from each pdf using pdf2nlp. pdf2nlp takes an input pdf and parses the text. The parsed text is then processed by a NLP pipeline that returns stemmed tokens, which are used by loadmodel to fit the saved ML model to the data. 
 
 #### Setup: ####
 * All the input pdfs should be placed in pdf2nlp/data/papers
@@ -44,3 +44,4 @@ To run the application in a Docker container:
 cd loadmodel
 docker run -v $(pwd)/data:/data --rm loadmodel vectorizer.pkl model.pkl
 ```
+#### Evaluating the results from loadmodel ####

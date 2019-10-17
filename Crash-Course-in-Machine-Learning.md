@@ -8,11 +8,15 @@ A **training** dataset is used to train the machine learning algorithm, it shoul
 
 NLP-Bio-Tools uses supervised machine learning for binary classification. To build a model, a large labelled training dataset is required that includes positive (belonging to a group) and negative (not belonging to a group) classes. To avoid bias, the training dataset should be balanced with an equal number of positive and negative documents. If you have a severly unbalanced dataset you should look at under or oversampling one of the classes.
 
-## Natural Language Processing ##
+## Natural Language Processing (NLP) ##
+The accuracy of a machine learning model depends greatly on the quality of the input data. In text classification problems, it is common to use a NLP pipeline to produce a clean and concise representation of the input documents. NLP pipelines usually include the follwing steps:
+* **tokenization**: each word and punctuation mark is separated out into individual tokens
+* **removing punctuation and numbers**: these are usually irrelevant data so they are removed
+* **removing stopwords**: common stopwords such as a, and, or, the, ... are removed
+* **stemming**: reducing words to their base form
 
 ## Feature Selection ##
+We select the top features from the NLP processed text that we want our machine learning algorithm to fit to. This further improves the quality of our data that we are passing to the algorithm. Many methods for feature selection exist including: bag-of-words (i.e. basic token counts), term frequency-inverse document (tf-idf), information gain, and chi-square.
 
 ## Machine learning algorithms for text classification ##
 It's important to choose a ML algorithm that is appropriate for your data. Algorithms that generally perform well for text classifcation tasks include: Naive Bayes, k-Nearest Neighbours, Regression Models, Decision Trees, Support Vector Machines, and Neural Networks.
-
-NLP-Bio-Tools uses [scikit learn](https://scikit-learn.org) to provide the following ML algorithms: Multinomial Naive Bayes, Bernoulli Naive Bayes, K-Nearest Neighbours, Logistic Regression and Support Vector Classification.

@@ -1,3 +1,5 @@
+## What is machine learning? ##
+
 ## Training, testing and validation datasets ##
 
 
@@ -7,6 +9,6 @@ The machine learning (ML) model built by NLP-Bio-Tools is a binary classificatio
 
 ## Natural Language Processing ##
 
-### Machine learning algorithms for text classification ###
+## Machine learning algorithms for text classification ##
 
 ## How to evaluate the performance of a ML model ##

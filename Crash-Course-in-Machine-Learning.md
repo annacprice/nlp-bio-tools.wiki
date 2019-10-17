@@ -10,6 +10,8 @@ NLP-Bio-Tools uses supervised machine learning for binary classification. To bui
 
 ## Natural Language Processing ##
 
+## Feature Selection ##
+
 ## Machine learning algorithms for text classification ##
 It's important to choose a ML algorithm that is appropriate for your data. Algorithms that generally perform well for text classifcation tasks include: Naive Bayes, k-Nearest Neighbours, Regression Models, Decision Trees, Support Vector Machines, and Neural Networks.
 

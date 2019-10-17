@@ -24,6 +24,10 @@ docker images
 ```
 
 ## Working with Images and Containers ##
+Build an image from a Dockerfile
+```
+docker build -t imagename /path/to/Dockerfile
+```
 Run an image, creating a container
 ```
 docker run user/image

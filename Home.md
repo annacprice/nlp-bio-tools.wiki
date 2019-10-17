@@ -16,3 +16,6 @@ When evaluating a saved ML model on new data:
 ```
 pdf2nlp -> loadmodel
 ```
+A further breakdown of the NLP pipeline can be seen below:
+
+<img height="400" src="https://github.com/annacprice/nlp-bio-tools/blob/master/nlp.png" />

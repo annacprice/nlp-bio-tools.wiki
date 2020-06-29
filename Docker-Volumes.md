@@ -4,10 +4,8 @@ We can attach a host volume to any directory in the container using the -v flag.
 ```
 docker run -v /path/to/volume/on/host:/path/to/directory/in/container imagename
 ```
-This will attach any files in the volume to the container, but any output files produced by the containerized software will not be saved to the host machine when using this method. 
 
-To automatically save any output files produced by the containerized software to the host machine, we have to specifically use the /data directory in the container. As well as attaching any input files to the container, when using the /data directory any files which are saved by the containerized software to this directory will also be automatically saved to the volume on the host machine. So to use the /data directory
+To automatically save any output files produced by the nlp-bio-tools to the host machine, we have to specifically use the /data directory in the container. So to use the /data directory
 ```
 docker run -v /path/on/host/data:/data imagename
 ```
-This command will also create the /data directory in the container if it does not already exist.
